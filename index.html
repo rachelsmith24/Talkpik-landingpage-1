@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TALKPIK Landing Page</title>
+    <meta
+      name="description"
+      content="TALKPIK은 더 명확한 학습과 TOPIK 목표 달성을 돕는 AI 기반 한국어 학습 플랫폼입니다."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      as="style"
+      crossorigin
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#hero">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="nav-shell">
+        <a class="brand" href="#hero" aria-label="Go to top">TALKPIK</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#about">TALKPIK 소개</a>
+          <a href="#feature">기능</a>
+          <a href="#customers">고객</a>
+          <a href="#contact">문의하기</a>
+        </nav>
+        <a class="button button-primary nav-cta" href="#contact">무료로 시작하기</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-section" id="hero">
+        <video
+          class="hero-video"
+          src="./assets/video/bakcground video hero section.mp4"
+          autoplay
+          muted
+          loop
+          playsinline
+          aria-hidden="true"
+        ></video>
+        <div class="hero-overlay"></div>
+
+        <div class="section-shell hero-shell">
+          <div class="hero-copy reveal">
+            <p class="hero-kicker">TALKPIK</p>
+            <h1>과 함께 한국어를 마스터하세요</h1>
+          </div>
+
+          <div class="hero-frame reveal">
+            <div class="hero-preview">
+              <img
+                src="./assets/image/herosction.png"
+                alt="TALKPIK 제품 미리보기"
+              />
+            </div>
+
+            <div class="ai-badge" aria-label="AI 교정 향상 배지">
+              <div class="ai-badge-heading">
+                <img src="./assets/icons/stat minus 1.svg" alt="" />
+                <span>AI Correction</span>
+              </div>
+              <div class="ai-meter"><span></span></div>
+              <p>Accuracy Improved by 85%</p>
+            </div>
+
+            <form class="waitlist-form" data-form-message="hero-message">
+              <label>
+                <span class="sr-only">이름</span>
+                <input type="text" name="name" placeholder="이름" required />
+              </label>
+              <label>
+                <span class="sr-only">이메일 주소</span>
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="이메일 주소"
+                  required
+                />
+              </label>
+              <label>
+                <span class="sr-only">목표 TOPIK 급수</span>
+                <select name="target-level" required>
+                  <option value="">목표 TOPIK 급수</option>
+                  <option value="TOPIK I">TOPIK I</option>
+                  <option value="TOPIK II">TOPIK II</option>
+                  <option value="TOPIK 3급">TOPIK 3급</option>
+                  <option value="TOPIK 4급">TOPIK 4급</option>
+                  <option value="TOPIK 5급">TOPIK 5급</option>
+                  <option value="TOPIK 6급">TOPIK 6급</option>
+                </select>
+              </label>
+              <button class="button button-primary" type="submit">
+                무료로 시작하기
+              </button>
+              <button
+                class="button button-icon"
+                type="submit"
+                aria-label="대기자 명단 등록"
+              >
+                <img src="./assets/icons/arrow right.svg" alt="" />
+              </button>
+            </form>
+            <p class="form-message" id="hero-message" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-section" id="about">
+        <canvas
+          class="dot-grid-canvas"
+          id="dot-grid"
+          aria-hidden="true"
+        ></canvas>
+        <div class="section-shell about-shell">
+          <div class="about-copy reveal">
+            <p class="eyebrow">WHAT IS TALKPIK</p>
+            <h2>
+              한국어를 더 똑똑하게,
+              <span>TALKPIK</span>과 함께 배우세요.
+            </h2>
+            <p>
+              Talkpik은 더 명확하게 공부하고 TOPIK을 더 효과적으로 달성할 수
+              있도록 도와주는 AI 기반 한국어 학습 플랫폼입니다.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-section" id="feature">
+        <div class="section-shell">
+          <div class="section-heading reveal">
+            <h2>목표를 향해 나아가는 사람들을 위해 설계되었습니다.</h2>
+            <p>
+              연습에서 실전 성과까지, Talkpik은 한국어를 배우고 TOPIK을
+              달성하는 데 필요한 도구를 제공합니다.
+            </p>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card feature-card-large reveal">
+              <div class="feature-content">
+                <img src="./assets/icons/wtrie.svg" alt="" class="feature-icon" />
+                <div>
+                  <h3>쓰기 마스터리</h3>
+                  <p>
+                    무엇이 왜 잘못되었는지 이해할 수 있도록, 즉각적인 의미 기반
+                    피드백과 문법 검사를 제공합니다.
+                  </p>
+                </div>
+              </div>
+              <div class="feature-preview">
+                <img src="./assets/image/1.png" alt="쓰기 학습 화면" />
+              </div>
+            </article>
+
+            <article class="feature-card reveal">
+              <div class="feature-content">
+                <img
+                  src="./assets/icons/my study.svg"
+                  alt=""
+                  class="feature-icon"
+                />
+                <div>
+                  <h3>나의 학습</h3>
+                  <p>
+                    TALKPIK은 에세이, 프롬프트, 어휘를 명확한 학습 시스템으로
+                    정리해 복습을 더 쉽게 하고, 목표 달성을 더 현실적으로
+                    만들어 줍니다.
+                  </p>
+                </div>
+              </div>
+              <div class="feature-preview">
+                <img src="./assets/image/2.png" alt="나의 학습 화면" />
+              </div>
+            </article>
+
+            <article class="feature-card reveal">
+              <div class="feature-content">
+                <img
+                  src="./assets/icons/dashboard.svg"
+                  alt=""
+                  class="feature-icon"
+                />
+                <div>
+                  <h3>지능형 대시보드</h3>
+                  <p>
+                    최근 학습 및 연습 결과를 바탕으로, 자신의 학습 진도를
+                    명확하게 파악하고 TOPIK 목표에 더 가까워지도록 학습 방향을
+                    조정할 수 있도록 도와줍니다.
+                  </p>
+                </div>
+              </div>
+              <div class="feature-preview">
+                <img src="./assets/image/3.png" alt="대시보드 화면" />
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="experience-section portfolio" id="experience">
+        <div class="section-shell experience-intro reveal">
+          <div class="section-heading">
+            <h2>한국어를 더 스마트하게 배우고 TOPIK에 더 가까워지는 방법</h2>
+            <p>
+              체계적으로 연습하고, 더 명확하게 학습하며, 한국어 학습자를 위해
+              설계된 AI 도구로 실질적인 성장을 만들어 보세요.
+            </p>
+          </div>
+        </div>
+
+        <div class="horiz-gallery-wrapper" id="gallery-wrapper">
+          <div class="horiz-gallery-sticky">
+            <div class="gallery-viewport">
+              <div class="horiz-gallery-strip" id="gallery-strip">
+                <article class="gallery-card gallery-card-z1">
+                  <img src="./assets/image/1.png" alt="TALKPIK 화면 1" />
+                </article>
+                <article class="gallery-card gallery-card-z2">
+                  <img src="./assets/image/2.png" alt="TALKPIK 화면 2" />
+                </article>
+                <article class="gallery-card gallery-card-z3">
+                  <img src="./assets/image/3.png" alt="TALKPIK 화면 3" />
+                </article>
+                <article class="gallery-card gallery-card-z4">
+                  <img src="./assets/image/4.png" alt="TALKPIK 화면 4" />
+                </article>
+                <article class="gallery-card gallery-card-z5">
+                  <img src="./assets/image/5.png" alt="TALKPIK 화면 5" />
+                </article>
+                <article class="gallery-card gallery-card-z6">
+                  <img src="./assets/image/6.png" alt="TALKPIK 화면 6" />
+                </article>
+                <article class="gallery-card gallery-card-z7">
+                  <img src="./assets/image/7.png" alt="TALKPIK 화면 7" />
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="customer-section" id="customers">
+        <div class="section-shell">
+          <div class="section-heading reveal">
+            <h2>목표를 향해 나아가는 사람들을 위해 설계되었습니다.</h2>
+            <p>
+              정부 장학금을 목표로 하든, 한국어로 자신만의 창의적인 표현을
+              다듬고 있든.
+            </p>
+          </div>
+
+          <div class="customer-grid">
+            <article class="customer-card reveal">
+              <img src="./assets/icons/education cap.svg" alt="" />
+              <h3>TOPIK 준비생</h3>
+              <p>
+                실제 시험과 유사한 채점 시뮬레이션을 포함한 체계적인 문제 풀이
+                연습을 제공합니다.
+              </p>
+            </article>
+            <article class="customer-card reveal">
+              <img src="./assets/icons/clock.svg" alt="" />
+              <h3>독학 학습자</h3>
+              <p>
+                바쁜 일정에도 맞출 수 있는 유연하고 체계적인 학습 시스템이
+                필요한 독학 학습자를 위한 서비스입니다.
+              </p>
+            </article>
+            <article class="customer-card reveal">
+              <img src="./assets/icons/work.svg" alt="" />
+              <h3>한국에서의 일과 삶</h3>
+              <p>
+                한국에서의 일상생활, 학업, 취업을 위해 한국어가 필요한 학습자를
+                위한 서비스입니다.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="section-shell contact-shell">
+          <div class="contact-panel reveal">
+            <div class="contact-copy">
+              <h2>Talkpik과 함께 한국어 학습 여정을 시작하세요</h2>
+              <p>
+                베타 대기자 명단에 등록하고, 더 스마트한 한국어 학습 방법을
+                경험하며 TOPIK 목표에 한 걸음 더 다가가세요
+              </p>
+
+              <form class="contact-form" data-form-message="contact-message">
+                <label>
+                  <span class="sr-only">이메일 입력</span>
+                  <input
+                    type="email"
+                    name="contact-email"
+                    placeholder="이메일을 입력하세요"
+                    required
+                  />
+                </label>
+                <button class="button button-primary button-block" type="submit">
+                  무료로 시작하기
+                </button>
+              </form>
+
+              <div class="contact-links">
+                <span>궁금한 점이 있으신가요?</span>
+                <button
+                  class="message-link"
+                  type="button"
+                  data-modal-open="contact-modal"
+                >
+                  메시지 보내기
+                </button>
+              </div>
+              <p class="form-message" id="contact-message" aria-live="polite"></p>
+            </div>
+
+            <div class="contact-visual" aria-hidden="true">
+              <img
+                class="floating-visual"
+                src="./assets/image/chat 3D.png"
+                alt=""
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-shell footer-shell">
+        <a class="brand footer-brand" href="#hero">TALKPIK</a>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="#about">TALKPIK 소개</a>
+          <a href="#feature">기능</a>
+          <a href="#customers">고객</a>
+          <a href="#contact">문의하기</a>
+        </nav>
+        <div class="social-links" aria-label="Social links">
+          <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+            <img src="./assets/icons/linkedin.svg" alt="" />
+          </a>
+          <a href="https://www.facebook.com" target="_blank" rel="noreferrer" aria-label="Facebook">
+            <img src="./assets/icons/fb.svg" alt="" />
+          </a>
+          <a href="https://www.tiktok.com" target="_blank" rel="noreferrer" aria-label="TikTok">
+            <img src="./assets/icons/tiktok.svg" alt="" />
+          </a>
+          <a href="mailto:hello@talkpik.com" aria-label="Gmail">
+            <img src="./assets/icons/gmail.svg" alt="" />
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <div
+      class="modal"
+      id="contact-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      aria-hidden="true"
+    >
+      <div class="modal-overlay" data-modal-close></div>
+      <div class="modal-dialog">
+        <button class="modal-close" type="button" data-modal-close aria-label="Close">
+          닫기
+        </button>
+        <div class="modal-body">
+          <h2 id="modal-title">메시지를 보내주세요</h2>
+          <p>
+            질문이나 제휴 문의, 혹은 초기 피드백을 남겨주시면 팀이 빠르게
+            답변드릴게요.
+          </p>
+          <form class="modal-form" data-form-message="modal-message">
+            <label>
+              <span>이름</span>
+              <input type="text" name="modal-name" placeholder="이름" required />
+            </label>
+            <label>
+              <span>이메일</span>
+              <input
+                type="email"
+                name="modal-email"
+                placeholder="이메일"
+                required
+              />
+            </label>
+            <label>
+              <span>메시지</span>
+              <textarea
+                name="modal-message-body"
+                rows="5"
+                placeholder="어떤 도움이 필요하신가요?"
+                required
+              ></textarea>
+            </label>
+            <div class="modal-actions">
+              <button class="button button-secondary" type="button" data-modal-close>
+                닫기
+              </button>
+              <button class="button button-primary" type="submit">보내기</button>
+            </div>
+            <p class="form-message" id="modal-message" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
